@@ -1,0 +1,5 @@
+CREATE DATABASE BancoSuporteTI
+GO
+
+USE BancoSuporteTI
+GO
